@@ -24,7 +24,7 @@ node packages/core/dist/bin.js --help
 
 - Keep CLI JSON output machine-readable and single-line; preserve the exit codes in `docs/cli.md`.
 - Never print env values or secrets in CLI output, and never write secrets to `.env` files.
-- Ask before adding runtime dependencies or changing package names, scopes or publish strategy.
+- Ask before changing package names, scopes or publish strategy.
 - Releases publish from a `v*` tag via `.github/workflows/release.yml`. Never force-push tags or branches.
 - Don't overwrite other people's uncommitted work.
 
