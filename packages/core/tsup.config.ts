@@ -2,7 +2,10 @@ import { defineConfig } from "tsup";
 
 // Entry points import modules that are not entry points themselves, which the
 // declaration build rejects while the tsconfig's `composite` is on.
-const dts = { compilerOptions: { composite: false } };
+// tsup 8 supplies baseUrl internally when it invokes the TypeScript 6 API.
+const dts = {
+  compilerOptions: { composite: false, ignoreDeprecations: "6.0" },
+};
 
 export default defineConfig([
   {
